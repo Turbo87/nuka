@@ -10,5 +10,6 @@
   "family": {"name": "Family", "emoji": ["🧑‍🧑‍🧒"]},
   "driving": {"name": "Driving", "emoji": ["🚙", "🚗"]},
   "playing": {"name": "Playing", "emoji": ["🧸"]},
-  "chilling": {"name": "Chilling", "emoji": ["🧊"], "still": 0.4}
+  "chilling": {"name": "Chilling", "emoji": ["🧊"], "still": 0.4},
+  "flying": {"name": "Flying", "emoji": ["✈️", "🛩️"]}
 }
