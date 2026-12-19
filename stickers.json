@@ -2,5 +2,6 @@
   "waving": {"name": "Waving", "emoji": ["👋"]},
   "sliding": {"name": "Sliding", "emoji": ["🛷"]},
   "sleeping": {"name": "Sleeping", "emoji": ["😴"]},
-  "worried": {"name": "Worried", "emoji": ["😟"], "still": 0.25}
+  "worried": {"name": "Worried", "emoji": ["😟"], "still": 0.25},
+  "crying": {"name": "Crying", "emoji": ["😢"], "still": 0.42}
 }
