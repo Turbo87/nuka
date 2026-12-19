@@ -9,5 +9,6 @@
   "refill": {"name": "Refill", "emoji": ["🥺"]},
   "family": {"name": "Family", "emoji": ["🧑‍🧑‍🧒"]},
   "driving": {"name": "Driving", "emoji": ["🚙", "🚗"]},
-  "playing": {"name": "Playing", "emoji": ["🧸"]}
+  "playing": {"name": "Playing", "emoji": ["🧸"]},
+  "chilling": {"name": "Chilling", "emoji": ["🧊"], "still": 0.4}
 }
