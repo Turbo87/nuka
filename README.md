@@ -14,6 +14,7 @@ Nuka is a polar bear cub featured in wordless animated stickers. This repository
 | 08 | Refill | 🥺 |
 | 09 | Family | 🧑‍🧑‍🧒 |
 | 10 | Driving | 🚙 🚗 |
+| 11 | Playing | 🧸 |
 
 ## Build
 

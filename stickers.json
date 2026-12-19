@@ -8,5 +8,6 @@
   "drinking": {"name": "Drinking", "emoji": ["🍼"], "still": 0.58},
   "refill": {"name": "Refill", "emoji": ["🥺"]},
   "family": {"name": "Family", "emoji": ["🧑‍🧑‍🧒"]},
-  "driving": {"name": "Driving", "emoji": ["🚙", "🚗"]}
+  "driving": {"name": "Driving", "emoji": ["🚙", "🚗"]},
+  "playing": {"name": "Playing", "emoji": ["🧸"]}
 }
