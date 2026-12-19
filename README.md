@@ -1,0 +1,36 @@
+# Nuka
+
+Nuka is a polar bear cub featured in wordless animated stickers. This repository contains the animation sources and the script that builds the Telegram stickers, GIFs and videos.
+
+| | Sticker | Emoji |
+|---|---|---|
+| 01 | Waving | 👋 |
+| 02 | Sliding | 🛷 |
+| 03 | Sleeping | 😴 |
+| 04 | Worried | 😟 |
+
+## Build
+
+The build needs [uv](https://docs.astral.sh/uv/) and FFmpeg with the libx264 encoder.
+
+```sh
+uv run build.py
+```
+
+The script reads the Lottie JSON files in `animations/` and writes these files to `dist/`:
+
+- `tgs/` contains the Telegram stickers.
+- `gif/` contains transparent 384 px GIFs for chat messages and documents.
+- `mp4/` contains 512 px videos on an ice blue background.
+
+Use `--only waving` to build a single sticker.
+
+## Add a sticker
+
+1. Add the animation to `animations/`. Its filename consists of the next number and a short name, such as `05-wink.json`. Use only the features that [Telegram supports](https://core.telegram.org/stickers#animated-stickers-and-emoji), a 512 × 512 canvas, 60 fps and at most 180 frames.
+2. Add the short name, the display name and the emoji to `stickers.json`, such as `"wink": {"name": "Wink", "emoji": ["😉", "😜"]}`. List the best match first and do not use an emoji for more than one sticker.
+3. Add the sticker to the table at the top of this README.
+
+## License
+
+This project is dedicated to the public domain under [CC0 1.0](LICENSE).
