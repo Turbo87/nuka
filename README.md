@@ -1,6 +1,6 @@
 # Nuka
 
-Nuka is a polar bear cub featured in wordless animated stickers. This repository contains the animation sources and the script that builds the Telegram stickers, GIFs and videos.
+Nuka is a polar bear cub featured in wordless animated stickers. This repository contains the animation sources and the scripts that build the Telegram stickers, GIFs, videos and a landing page. [Browse and download the stickers](https://turbo87.github.io/nuka/).
 
 | | Sticker | Emoji |
 |---|---|---|
@@ -15,9 +15,10 @@ The build needs [uv](https://docs.astral.sh/uv/) and FFmpeg with the libx264 enc
 
 ```sh
 uv run build.py
+uv run build_site.py
 ```
 
-The script reads the Lottie JSON files in `animations/` and writes these files to `dist/`:
+`build.py` reads the Lottie JSON files in `animations/` and writes these files to `dist/`:
 
 - `tgs/` contains the Telegram stickers.
 - `gif/` contains transparent 384 px GIFs for chat messages and documents.
@@ -25,10 +26,12 @@ The script reads the Lottie JSON files in `animations/` and writes these files t
 
 Use `--only waving` to build a single sticker.
 
+`build_site.py` assembles the landing page in `dist/site/` from these files, `stickers.json` and the page sources in `site/`. Preview it with `python3 -m http.server --directory dist/site`.
+
 ## Add a sticker
 
 1. Add the animation to `animations/`. Its filename consists of the next number and a short name, such as `05-wink.json`. Use only the features that [Telegram supports](https://core.telegram.org/stickers#animated-stickers-and-emoji), a 512 × 512 canvas, 60 fps and at most 180 frames.
-2. Add the short name, the display name and the emoji to `stickers.json`, such as `"wink": {"name": "Wink", "emoji": ["😉", "😜"]}`. List the best match first and do not use an emoji for more than one sticker.
+2. Add the short name, the display name and the emoji to `stickers.json`, such as `"wink": {"name": "Wink", "emoji": ["😉", "😜"]}`. List the best match first and do not use an emoji for more than one sticker. The landing page uses the middle frame as the thumbnail. Set `still` to a value from 0 up to 1 to choose another point in the loop.
 3. Add the sticker to the table at the top of this README.
 
 ## License
