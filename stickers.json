@@ -7,5 +7,7 @@
   "weeping": {"name": "Weeping", "emoji": ["😭"], "still": 0.25},
   "drinking": {"name": "Drinking", "emoji": ["🍼"], "still": 0.58},
   "refill": {"name": "Refill", "emoji": ["🥺"]},
-  "family": {"name": "Family", "emoji": ["🧑‍🧑‍🧒"]}
+  "family": {"name": "Family", "emoji": ["🧑‍🧑‍🧒"]},
+  "driving": {"name": "Driving", "emoji": ["🚙", "🚗"]},
+  "playing": {"name": "Playing", "emoji": ["🧸"]}
 }
