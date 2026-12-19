@@ -31,7 +31,7 @@ from telethon.tl.types import (
 
 from build import ROOT, build_tgs, slug
 
-PACK = "nuka"
+PACK = "nuka_cub"
 TITLE = "Nuka"
 
 
