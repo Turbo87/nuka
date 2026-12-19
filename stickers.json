@@ -4,5 +4,6 @@
   "sleeping": {"name": "Sleeping", "emoji": ["😴"]},
   "worried": {"name": "Worried", "emoji": ["😟"], "still": 0.25},
   "crying": {"name": "Crying", "emoji": ["😢"], "still": 0.42},
-  "weeping": {"name": "Weeping", "emoji": ["😭"], "still": 0.25}
+  "weeping": {"name": "Weeping", "emoji": ["😭"], "still": 0.25},
+  "drinking": {"name": "Drinking", "emoji": ["🍼"], "still": 0.58}
 }
