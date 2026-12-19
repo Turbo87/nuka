@@ -26,7 +26,7 @@ uv run build_site.py
 
 Use `--only waving` to build a single sticker.
 
-`build_site.py` assembles the landing page in `dist/site/` from these files, `stickers.json` and the page sources in `site/`. Preview it with `python3 -m http.server --directory dist/site`.
+`build_site.py` assembles the landing page in `dist/site/` from these files, `stickers.json` and the page sources in `site/`. Preview it with `python3 -m http.server --directory dist/site`. Every push to `main` deploys the page to GitHub Pages. Pull requests run the same build without deploying it.
 
 ## Add a sticker
 
