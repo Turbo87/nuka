@@ -1,6 +1,6 @@
 # Nuka
 
-Nuka is a polar bear cub featured in wordless animated stickers. This repository contains the animation sources and the scripts that build the Telegram stickers, GIFs, videos and a landing page. [Browse and download the stickers](https://turbo87.github.io/nuka/).
+Nuka is a polar bear cub featured in wordless animated stickers. This repository contains the animation sources and the scripts that build the Telegram stickers, GIFs, videos and a landing page. [Browse and download the stickers](https://turbo87.github.io/nuka/) or [add them to Telegram](https://t.me/addstickers/nuka_cub).
 
 | | Sticker | Emoji |
 |---|---|---|
